@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
@@ -16,7 +16,7 @@ updates:
       - /
       - /docs-assets/app
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 0
     cooldown:
       default-days: 7
@@ -30,7 +30,7 @@ updates:
       - /docs-assets/app
       - /docs-assets/screenshots
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 0
     cooldown:
       default-days: 7
@@ -42,7 +42,7 @@ updates:
     directory: /
     target-branch: 5.x
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
@@ -54,7 +54,7 @@ updates:
     directory: /
     target-branch: 3.x
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
@@ -66,7 +66,7 @@ updates:
     directory: /
     target-branch: 2.x
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
